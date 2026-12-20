@@ -141,7 +141,7 @@
       # Hydra flake jobsets evaluate `flake.outputs.hydraJobs or checks`;
       # checks are x86_64-only VM tests, so expose the per-system package
       # builds as the Hydra jobs.
-      hydraJobs = perSystemOutputs.packages or { };
+      hydraJobs = perSystemOutputs.x86_64-linux.packages or { };
 
       nixosModules = import ./modules;
 
